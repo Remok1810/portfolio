@@ -1,0 +1,694 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+
+nav {
+    box-shadow: 0px 5px 8px black;
+    position: sticky !important;
+    z-index: 10;
+    left: 0;
+    top: 0;
+    width: 100%;
+
+
+
+
+}
+
+
+
+.nav-link:hover {
+    border-bottom: 1px solid yellow !important;
+    color: white !important;
+}
+
+/* --------home section---- */
+
+
+
+.cont1 {
+
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+
+
+
+.home {
+    background: url(./IMG-20250723-WA0005.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+
+    display: flex;
+    align-items: center;
+
+}
+
+.column1 {
+
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+}
+
+
+.list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    height: 100px;
+    width: 500px;
+    overflow: hidden;
+
+
+}
+
+.list p {
+    position: absolute;
+    font-size: 40px;
+    opacity: 0;
+    animation: text 9s ease-in-out infinite;
+
+    color: yellow;
+}
+
+.list p:nth-child(1) {
+    animation-delay: 0s;
+
+}
+
+.list p:nth-child(2) {
+    animation-delay: 3s;
+
+}
+
+.list p:nth-child(3) {
+    animation-delay: 6s;
+
+}
+
+
+@keyframes text {
+
+    0%,
+    10% {
+        opacity: 1;
+
+
+    }
+
+    11%,
+    33% {
+        opacity: 1;
+    }
+
+    34%,
+    100% {
+        opacity: 0;
+    }
+
+}
+
+.para1 {
+    margin-bottom: 20px;
+}
+
+.para1 p {
+    font-size: 20px;
+    font-weight: 10;
+    letter-spacing: 4px;
+}
+
+.name h1 {
+    display: inline-block;
+    letter-spacing: 4px;
+    border-bottom: 2px solid yellow;
+
+
+}
+
+.row1 button {
+    box-shadow: 5px 5px 10px yellow;
+    border: 2px solid white;
+
+
+}
+
+/* -----column2--- */
+.column2 {
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.profile {
+
+    width: 300px;
+    height: 310px;
+    border-radius: 50%;
+    box-shadow: 5px 5px 10px yellow;
+    margin-right: 30px;
+
+    margin-right: 50px;
+
+
+}
+
+.profile img {
+    width: 300px;
+    height: 310px;
+    border-radius: 50%;
+
+
+}
+
+.profile:hover {
+    box-shadow: 5px 10px 10px yellow;
+
+
+}
+
+
+
+
+/* ------------------ ABOUT------------------------ */
+
+.About {
+    background: url(./jeremy-bishop-G9i_plbfDgk-unsplash\ \(1\).jpg);
+    background-position: center;
+    background-size: cover;
+    color: white;
+}
+
+.how {
+
+    margin-top: 1%;
+}
+
+.hoops {
+    margin-top: 70px;
+}
+
+
+.About1,
+.About2 {
+
+    height: 100vh;
+
+
+}
+
+.About1 img {
+    width: 450px;
+    height: 450px;
+    border: 2px solid;
+    border-radius: 20px;
+
+
+}
+
+.about-pic {
+    box-shadow: 5px 10px 10px white;
+    border-radius: 20px;
+    margin-bottom: 150px !important;
+
+}
+
+.about-pic:hover {
+    box-shadow: 5px 10px 10px red;
+    border-radius: 20px;
+    transform: scale(1.1);
+
+}
+
+
+.About1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+
+}
+
+.hi,
+.bye {
+
+
+
+    display: flex;
+
+
+
+}
+
+.half {
+
+    margin-top: 50px;
+
+
+
+}
+
+.detail1 span,
+.detail2 span {
+    opacity: 70%;
+
+}
+
+.letter {
+    border-bottom: 2px solid yellow;
+}
+
+.buttons button:hover {
+    box-shadow: 5px 5px 7px red;
+
+
+}
+
+.buttons button {
+    box-shadow: 0px 2px 2px white;
+    border-radius: 20px;
+
+}
+
+.About2 h3 {
+    font-weight: 600;
+
+}
+
+
+/* ---------------SKILLS------------------ */
+
+
+
+.skills {
+    height: 120vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.425), rgba(0, 0, 0, 0.534)), url(./182428240217.jpg);
+    background-position: center;
+    background-size: cover;
+    color: white;
+}
+
+.skill1 {
+
+
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+
+
+}
+
+.pass1,
+.pass2 {
+
+    margin-top: 40px;
+    padding: 10px;
+
+
+}
+
+.bus {
+    margin-top: 40px;
+}
+
+.progress {
+    margin-top: 10px;
+    overflow: hidden;
+
+}
+
+.mom {
+
+    padding: 10px;
+    margin: 20px;
+
+
+}
+
+.p1 {
+
+
+    line-height: 20px;
+    color: red;
+    width: 0;
+    line-height: 20px;
+    border-radius: 10px;
+    ;
+    padding-right: 30px;
+    transition: width 2s ease-in-out;
+    font-weight: bold;
+    animation-iteration-count: infinite;
+    animation: one 4s forwards;
+
+
+}
+
+@keyframes one {
+    from {
+        width: 0%;
+    }
+
+    to {
+        width: 98%;
+    }
+}
+
+.p2 {
+    line-height: 20px;
+    color: red;
+    width: 0;
+    line-height: 20px;
+    border-radius: 10px;
+    ;
+    padding-right: 30px;
+    transition: width 2s ease-in-out;
+    font-weight: bold;
+    animation-iteration-count: infinite;
+    animation: two 4s forwards;
+
+}
+
+@keyframes two {
+    from {
+        width: 0%;
+    }
+
+    to {
+        width: 95%;
+    }
+}
+
+.p3 {
+    line-height: 20px;
+    color: red;
+    width: 0;
+    line-height: 20px;
+    border-radius: 10px;
+    ;
+    padding-right: 30px;
+    transition: width 2s ease-in-out;
+    font-weight: bold;
+    animation-iteration-count: infinite;
+    animation: three 4s forwards;
+
+}
+
+@keyframes three {
+    from {
+        width: 0%;
+    }
+
+    to {
+        width: 90%;
+    }
+}
+
+.p4 {
+    line-height: 20px;
+    color: red;
+    width: 0;
+    line-height: 20px;
+
+    padding-right: 30px;
+    transition: width 2s ease-in-out;
+    font-weight: bold;
+    animation-iteration-count: infinite;
+    animation: four 4s forwards;
+
+}
+
+@keyframes four {
+    from {
+        width: 0%;
+    }
+
+    to {
+        width: 80%;
+    }
+}
+
+.p5 {
+    line-height: 20px;
+    color: red;
+    width: 0;
+    line-height: 20px;
+    border-radius: 10px;
+    ;
+    padding-right: 30px;
+    transition: width 2s ease-in-out;
+    font-weight: bold;
+    animation-iteration-count: infinite;
+    animation: five 4s forwards;
+
+}
+
+@keyframes five {
+    from {
+        width: 0%;
+    }
+
+    to {
+        width: 92%;
+    }
+}
+
+.p6 {
+    line-height: 20px;
+    color: red;
+    width: 0;
+    line-height: 20px;
+    border-radius: 10px;
+    ;
+    padding-right: 30px;
+    transition: width 2s ease-in-out;
+    font-weight: bold;
+
+    animation: six 4s forwards;
+
+}
+
+@keyframes six {
+    from {
+        width: 0%;
+    }
+
+    to {
+        width: 80%;
+
+    }
+}
+
+.mm {
+    margin-top: 80px;
+}
+
+
+/* --------CERTIFICATION------ */
+
+
+.certification {
+    height: 160vh;
+    background:  url(./27230.jpg);
+    background-position: center;
+    background-size: cover;
+    color: white;
+}
+
+.cer {
+    margin-top: 70px;
+}
+
+.a1,
+.a2,
+.a3,
+.a4 {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.a1 img {
+    width: 300px;
+    height: 200px;
+    border: 2px solid white;
+    box-shadow: 0px 4px 10px white;
+    border-radius: 10px;
+
+}
+
+.a2 img {
+    width: 300px;
+    height: 200px;
+    border: 3px solid white;
+    box-shadow: 0px 2px 10px white;
+    border-radius: 10px;
+}
+
+.a3 img {
+    width: 300px;
+    height: 200px;
+    border: 2px solid white;
+    box-shadow: 0px 2px 10px white;
+    border-radius: 10px;
+}
+
+.a4 img {
+    width: 300px;
+    height: 200px;
+    border: 2px solid white;
+    box-shadow: 0px 2px 10px white;
+    border-radius: 10px;
+}
+
+.a1 img:hover,
+.a2 img:hover,
+.a3 img:hover,
+.a4 img:hover {
+    cursor: pointer;
+    box-shadow: 0px 5px 10px yellow;
+    transform: scale(1.3);
+
+}
+
+.cer {
+    font-weight: 500;
+    letter-spacing: 2px;
+
+}
+
+/* ---------CONTACT------- */
+.contact {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.425), rgba(0, 0, 0, 0.534)), url(./black-brick-wall-textured-background.jpg);
+    background-position: center;
+    background-size: cover;
+    color: white;
+    border-top: 2px solid black;
+    box-shadow: 0px 2px 40px red;
+}
+
+.con {
+    margin-top: 80px;
+}
+
+.info {
+    border: 1px solid white;
+    height: 400px;
+}
+
+.info:hover {
+    box-shadow: 0px 2px 10px white;
+    transform: scale(1.1);
+}
+
+.helloo {
+
+    width: 300px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+
+
+
+}
+
+.m1,
+.m2 {
+
+    padding: 12px;
+
+}
+
+textarea {
+    height: 150px;
+}
+
+input::placeholder {
+    text-align: center;
+
+
+}
+
+
+.btn {
+    box-shadow: 0px 2px 10px white;
+}
+
+
+/* ----------footer------------ */
+
+.footer {
+    height: 30vh;
+    background-color: black;
+    border-top: 2px solid rgb(0, 0, 0);
+    box-shadow: 0px 5px 50px red;
+    color: white;
+}
+
+
+.container-fluid {
+    
+    justify-content: center;
+
+
+}
+
+.container-fluid a {
+    margin-left: 20px;
+}
+
+
+.bx {
+    border: 2px solid black;
+    padding: 7px;
+    border-radius: 100%;
+    background-color: black;
+    box-shadow: 0px 2px 10px white;
+
+
+}
+.bx:hover{
+    transform: scale(1.1);
+    box-shadow: 0px 4px 10px white;
+}
+
+.bx {
+
+    margin-top: 20px;
+    font-size: 30px;
+}
+
+.container-fluid .poor{
+    font-size:12px;
+    opacity: 50%;
+
+}
+
+.container-fluid .moor{
+    font-size:12px;
+
+}
+.container-fluid span{
+    font-size:12px;
+    opacity: 50%;
+
+}
